@@ -1,0 +1,5 @@
+Test Case,Expected Result,Observed Result,Status
+Dataset Validation,Dataset loaded and churn labels valid,Dataset valid,PASS
+Prediction Validation,Valid binary predictions,Predictions generated successfully,PASS
+Confusion Matrix Validation,2x2 matrix with correct total,Confusion matrix generated,PASS
+Pipeline Validation,Model predicts for a new record,Single-record prediction successful,PASS
